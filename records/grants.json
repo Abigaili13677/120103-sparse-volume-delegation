@@ -1,0 +1,26 @@
+[
+  {
+    "id": "diagnostic",
+    "volume": "v1",
+    "audience": "support",
+    "pages": [
+      0,
+      1,
+      3
+    ],
+    "until": 22,
+    "media_budget_bytes": 16
+  },
+  {
+    "id": "denied-page",
+    "volume": "v1",
+    "page": 2,
+    "scope": "line-a"
+  },
+  {
+    "id": "withdraw",
+    "volume": "v1",
+    "page": 3,
+    "at": 20
+  }
+]

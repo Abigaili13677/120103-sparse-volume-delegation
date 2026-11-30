@@ -1,0 +1,28 @@
+[
+  {
+    "id": "reuse",
+    "block": "block-b",
+    "change_to": "NEW06603",
+    "owner": "line-b",
+    "at": 18
+  },
+  {
+    "id": "early",
+    "volume": "v1",
+    "recipient": "support",
+    "pages": [
+      0
+    ],
+    "at": 19
+  },
+  {
+    "id": "later",
+    "volume": "v1",
+    "recipient": "support",
+    "pages": [
+      1,
+      3
+    ],
+    "at": 21
+  }
+]
